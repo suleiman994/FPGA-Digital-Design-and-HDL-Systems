@@ -1,0 +1,5 @@
+configuration,pipeline_stage_count,group_delays_ns,critical_path_ns,fmax_mhz,latency_cycles,initiation_interval_cycles,throughput_samples_per_second,lut_count,register_count,dsp_count,bram_count,setup_slack_at_100MHz_ns
+Combinational,1,[14.1],14.1,69.20415224913495,1,1,69204152.24913494,138,64,2,0,-4.449999999999999
+One register,2,"[8.6, 5.5]",8.6,111.731843575419,2,1,111731843.57541901,138,96,2,0,1.0500000000000007
+Two registers,3,"[5.0, 6.5, 2.6]",6.5,145.985401459854,3,1,145985401.45985398,138,128,2,0,3.1500000000000004
+Three registers,4,"[1.2, 7.4, 4.4, 1.1]",7.4,129.03225806451613,4,1,129032258.06451613,138,160,2,0,2.25

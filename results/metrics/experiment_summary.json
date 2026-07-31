@@ -1,0 +1,44 @@
+{
+  "series": "Embedded Systems, FPGA, GPU, ASIC and PCB",
+  "phase": 5,
+  "topic": "FPGA systems and digital hardware design",
+  "best_pipeline_configuration": {
+    "configuration": "Two registers",
+    "pipeline_stage_count": 3,
+    "group_delays_ns": [
+      5.0,
+      6.5,
+      2.6
+    ],
+    "critical_path_ns": 6.5,
+    "fmax_mhz": 145.985401459854,
+    "latency_cycles": 3,
+    "initiation_interval_cycles": 1,
+    "throughput_samples_per_second": 145985401.45985398,
+    "lut_count": 138,
+    "register_count": 128,
+    "dsp_count": 2,
+    "bram_count": 0,
+    "setup_slack_at_100MHz_ns": 3.1500000000000004
+  },
+  "fir_12_bit": {
+    "total_bits": 12.0,
+    "fractional_bits": 8.0,
+    "rmse": 0.0020961867746590803,
+    "maximum_absolute_error": 0.004188062587556662
+  },
+  "important_notes": [
+    "An FPGA implements spatial hardware structures rather than executing every operation sequentially like a CPU.",
+    "LUTs implement combinational truth tables, while flip-flops store synchronous state.",
+    "Block RAM stores larger on-chip memories and DSP slices accelerate multiply-accumulate operations.",
+    "Simulation verifies functional behavior; synthesis maps RTL into hardware resources; implementation places and routes those resources.",
+    "Nonblocking assignments are normally used for clocked sequential logic, while blocking assignments are commonly used for combinational procedural logic.",
+    "Setup slack must remain nonnegative after accounting for path delay, clock uncertainty, and setup time.",
+    "Pipelining raises maximum frequency and throughput but adds registers and latency cycles.",
+    "Fixed-point arithmetic reduces resource cost but introduces quantization and overflow risk.",
+    "Clock-domain crossings require synchronizers, handshakes, asynchronous FIFOs, or other protocol-specific structures.",
+    "A two-flip-flop synchronizer is appropriate for a single slowly changing control bit, not for a multi-bit bus.",
+    "Resource utilization, timing closure, power, and I/O constraints must be validated using the target FPGA toolchain.",
+    "The included Verilog is educational and should be synthesized, constrained, simulated, and reviewed before hardware deployment."
+  ]
+}

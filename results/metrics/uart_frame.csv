@@ -1,0 +1,11 @@
+bit_index,level,meaning
+0,0,start
+1,1,data_0
+2,0,data_1
+3,1,data_2
+4,0,data_3
+5,0,data_4
+6,1,data_5
+7,0,data_6
+8,1,data_7
+9,1,stop

@@ -1,0 +1,6 @@
+metric,value
+Estimated Fmax [MHz],145.985401459854
+Pipeline latency [cycles],3.0
+4-lane LUT utilization [%],1.0375939849624058
+4-lane DSP utilization [%],3.6363636363636362
+12-bit FIR RMSE,0.0020961867746590803
